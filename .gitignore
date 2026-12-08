@@ -1,0 +1,17 @@
+# Patient data
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Build output
+target/
+build/
+
+# Large local files and scans
+*.zip
+*.stl
+*.tif
+*.jpg
+
+.claude/
